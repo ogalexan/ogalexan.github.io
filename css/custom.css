@@ -1,0 +1,32 @@
+/* Split the screen in half */
+.split {
+  height: calc(100vh - 120px);
+  min-height: 300px;
+  width: 50%;
+  position: relative;
+  overflow: hidden;
+  padding-top: 20px;
+}
+
+/* Control the left side */
+.left {
+  float: left;
+}
+
+/* Control the right side */
+.right {
+  float: right;
+}
+
+/* If you want the content centered horizontally and vertically */
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+footer {
+  clear: both;
+}
