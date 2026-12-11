@@ -4,6 +4,22 @@
         <meta charset="utf-8">
         <title>Let's Discuss Food</title>
         <link rel="stylesheet" href="css/custom.css">
+
+<!-- JavaScript for drag and drop functionality -->
+<script>
+    function dragStartHandler(ev) {
+        ev.dataTransfer.setData("text", ev.target.id);
+    }
+    function dragoverHandler(ev) {
+        ev.preventDefault();
+    }
+    function dropHandler(ev) {
+        ev.preventDefault();
+        const data = ev.dataTransfer.getData("text");
+        ev.target.appendChild(document.getElementById(data));
+    }
+</script>
+
     </head>
 
     <body>
@@ -14,20 +30,23 @@
         <h2>What is in your Pantry?</h2>
         <p>Drag to Your Pantry</p>
 
-
         <div class = "split left">
             <div class = "centered">
                 <h2>Shop</h2>
                 <p>Drag to Your Pantry</p>
                 <!--Load images here to start-->
-                <img src="images/broccoli.jpg" alt="Broccoli">
+                 <div class="dropzone" id="dropzone1" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"></div>
+                <img id="broccoli" src="images/broccoli.jpg" alt="Broccoli" draggable="true" ondragstart="dragStartHandler(event)">
+
             </div>
         </div>
 
-        <div class = "split right">
+        <div class = "split right" id="div1" ondragover="dragoverHandler(event)">
             <div class = "centered">
                 <h2>Pantry</h2>
                 <p>What's for dinner?</p>
+                <!-- Location for dropped images-->
+                 <div class="dropzone" id="dropzone2" ondrop="dropHandler(event)" ondragover="dragoverHandler(event)"></div>
             </div>
         </div>
 

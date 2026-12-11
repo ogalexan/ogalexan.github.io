@@ -30,3 +30,12 @@
 footer {
   clear: both;
 }
+
+img {
+  max-width: 30%;
+  height: auto;
+}
+
+/*#div1, #div2 {
+  /*to be determined
+}
