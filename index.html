@@ -18,6 +18,8 @@
         const data = ev.dataTransfer.getData("text");
         ev.target.appendChild(document.getElementById(data));
     }
+
+    // Run 
 </script>
 
     </head>
@@ -53,6 +55,26 @@
     <footer>
         <!-- Footer content goes here -->
     </footer>
+
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyDSYiY9H4bqTAeMfuNTxoRd7VVGyheRdDI",
+    authDomain: "grub-b1f10.firebaseapp.com",
+    projectId: "grub-b1f10",
+    storageBucket: "grub-b1f10.firebasestorage.app",
+    messagingSenderId: "65447814965",
+    appId: "1:65447814965:web:08da5db2a8439b4157ce7c"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    </script>
 
     </body>
 </html>
